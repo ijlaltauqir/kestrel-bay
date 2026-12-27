@@ -4,7 +4,8 @@ An open-world city driving simulator for the browser. Three.js, TypeScript, Vite
 
 ## Play
 
-- Quickest: open `dist/index.html`. The build is one self-contained file, so double-clicking works.
+- **Play in your browser: https://ijlaltauqir.github.io/kestrel-bay/**
+- Offline: open `dist/index.html`. The build is one self-contained file, so double-clicking works.
 - From source (Node 20.19 or newer):
 
 ```
