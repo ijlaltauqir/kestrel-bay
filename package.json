@@ -1,0 +1,25 @@
+{
+  "name": "kestrel-bay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kestrel Bay - an open-world city driving simulator for the browser",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:physics": "tsx tests/physics.test.ts",
+    "test:world": "tsx tests/roads.test.ts"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.3",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vite": "^7.3.8"
+  }
+}
